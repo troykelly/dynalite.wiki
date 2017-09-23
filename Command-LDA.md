@@ -1,4 +1,5 @@
-Loads a memory address for manipulation or comparison.
+Load the accumulator.
+Typically used to load a value or memory address for manipulation or comparison.
 
 ## Example
 This example demonstrates calculating the preset code from an Opcode message. Dynalite has a very complex way of transmitting the preset number when it is not a Linear Preset.
@@ -59,3 +60,5 @@ PresetIs4:
 	Send4("Preset 4 Pressed")
 	NULL
 ```
+### Related
+[LDX](Command-LDX)|[LDY](Command-LDY)|[STA](Command-STA)|[STX](Command-STX)|[STY](Command-STY)
