@@ -7,5 +7,5 @@ This is not authorised, endorsed and approved by Philips. Contribution to the wi
 It's important to note - you can write scripts that can potentially damage your system. Like anything, think about what you are doing and take responsibility for it. You use the advice, code and collective knowledge from here are your own risk.
 
 * [Command Reference](CommandReference)
-* [CodeExamples](CodeExamples)
+* [Code Examples](CodeExamples)
 * [Integration Examples](IntegrationExamples)
