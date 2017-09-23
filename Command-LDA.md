@@ -61,4 +61,4 @@ PresetIs4:
 	NULL
 ```
 ### Related
-[LDX](Command-LDX)|[LDY](Command-LDY)|[STA](Command-STA)|[STX](Command-STX)|[STY](Command-STY)
+[LDX](Command-LDX) | [LDY](Command-LDY) | [STA](Command-STA) | [STX](Command-STX) | [STY](Command-STY)
