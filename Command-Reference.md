@@ -8,9 +8,12 @@ Dynalite event commands are typically written in Assembly with an assortment of 
 * [INC](Command-INC)
 * [LDA](Command-LDA)
 * [LDX](Command-LDX)
+* [LDY](Command-LDY)
 * [MUL](Command-MUL)
 * [NULL](Command-NULL)
 * [STA](Command-STA)
+* [STX](Command-STX)
+* [STY](Command-STY)
 * [SUB](Command-SUB)
 ## Dynalite
 * [PRESET](Command-PRESET)
