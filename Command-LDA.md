@@ -1,9 +1,10 @@
 Loads a memory address for manipulation or comparison.
 
 ## Example
+This example demonstrates calculating the preset code from an Opcode message. Dynalite has a very complex way of transmitting the preset number when it is not a Linear Preset.
 ```
 //Extract Preset Number from Opcode
-	LDA ~3					//Opcode
+	LDA ~3					// Opcode
 	CMP #0x65 				// Linear Preset 
 	BRZ Linear_Preset
 	CMP #0x00
