@@ -1,3 +1,3 @@
-* [CMP](command/cmp)
-* [BRZ](command/brz)
-* [PRESET](command/preset)
+* [CMP](command_cmp)
+* [BRZ](command_brz)
+* [PRESET](command_preset)
