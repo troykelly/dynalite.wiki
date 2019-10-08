@@ -1,9 +1,15 @@
 Dynalite event commands are typically written in Assembly with an assortment of Dynalite specific commands.
+
 ## Assembly
 * [ADD](Command-ADD)
-* [BRA](Command-BRA)
-* [BRP](Command-BRA)
-* [BRZ](Command-BRZ)
+* [BRZ](Branching-Statements) **BR**anch **Z**ero
+* [BNE](Branching-Statements) **B**ranch **N**ot **E**qual
+* [BPL](Branching-Statements) **B**anch **PL**us
+* [BMI](Branching-Statements) **B**ranch **MI**nus
+* [BCC](Branching-Statements) **B**ranch **C**arry **C**lear
+* [BRC](Branching-Statements) **BR**anch **C**arry
+* [BRA](Branching-Statements) **BR**anch **A**lways
+* [BRP](Command-BRP)
 * [CMP](Command-CMP)
 * [INC](Command-INC)
 * [LDA](Command-LDA)
