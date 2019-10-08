@@ -1,5 +1,13 @@
 Dynalite event commands are typically written in Assembly with an assortment of Dynalite specific commands.
 
+## Dynalite
+* [PRESET](Command-PRESET)
+* [PRESETOFFSET](Command-PRESETOFFSET)
+* [CHANNELLEVEL](Command-CHANNELLEVEL)
+* [DYNET](Command-DYNET)
+* [LEDONOFF](Command-LEDONOFF)
+* [SEND4](Command-SEND4)
+
 ## Assembly
 * [ADD](Command-ADD)
 * [BRZ](Branching-Statements) **BR**anch **Z**ero
@@ -21,9 +29,3 @@ Dynalite event commands are typically written in Assembly with an assortment of 
 * [STX](Command-STX)
 * [STY](Command-STY)
 * [SUB](Command-SUB)
-## Dynalite
-* [PRESET](Command-PRESET)
-* [PRESETOFFSET](Command-PRESETOFFSET)
-* [CHANNELLEVEL](Command-CHANNELLEVEL)
-* [DYNET](Command-DYNET)
-* [SEND4](Command-SEND4)
