@@ -1,4 +1,4 @@
-Dynalite can integrate incredibly well with almost any system that can sit on the same network and send events.
+Philips Dynalite can integrate incredibly well with almost any system that can sit on the same network and send events.
 ## Elk M1 / Ness M1 Panel
 The Elk/Ness M1 Panel is an exceptionally old, no longer maintained, security/automation panel.
 Although Elk and Ness have given up on it - the panel has a fairly large install base and an active community of home automation enthusiasts who use it.
