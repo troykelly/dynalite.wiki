@@ -19,3 +19,4 @@ Dynalite event commands are typically written in Assembly with an assortment of 
 * [PRESET](Command-PRESET)
 * [PRESETOFFSET](Command-PRESETOFFSET)
 * [DYNET](Command-DYNET)
+* [SEND4](Command-SEND4)
