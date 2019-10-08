@@ -1,1 +1,1 @@
-[Command Reference](Command-Reference)
+[Command Reference](Command-Reference) | [Code Examples](Code-Examples)
