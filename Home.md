@@ -1,4 +1,4 @@
-Dynalite programming support sites have come and gone - it's time for something with some stability.
+Philips Dynalite programming support sites have come and gone - it's time for something with some stability.
 
 This is a central public resource for those trying to implement, maintain and repair Philips Dynalite systems.
 
